@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "transcended_smiths",
+  "version": "1.0.0",
+  "name": "Transcended Smiths",
+  "description": "Armorer, Weapon Smith and Tool Smith villagers gain a transcended master tier that trades enchanted netherite gear for a stack of emeralds plus the diamond version.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.enderdevelopment.transcendedsmiths.TranscendedSmiths"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
